@@ -538,7 +538,7 @@ flowchart TB
 | 1 | **Agentic AI** — Andrew Ng (DeepLearning.AI) | متوسط | Reflection، Tool Use، Planning، Multi-Agent، Evals؛ Python بدون فریم‌ورک | https://www.deeplearning.ai/courses/agentic-ai/ |
 | 2 | **Hugging Face AI Agents Course** (رایگان) | مقدماتی تا پیشرفته | ساخت عملی، فریم‌ورک‌ها، پروژه نهایی | https://huggingface.co/learn/agents-course |
 | 3 | **OpenAI Agents SDK** | متوسط تا پیشرفته | Agents، Handoffs، Guardrails، Sessions، Tracing | https://openai.github.io/openai-agents-python/ |
-| 4 | **Building Effective Agents** — Anthropic | همه سطوح | الگوهای Workflow و Agent؛ کی Agent نسازیم | https://www.anthropic.com/engineering/building-effective-agents |
+| 4 | **Building Effective Agents** — Anthropic | همه سطوح | الگوهای Workflow و Agent؛ کی Agent نسازیم | https://www.anthropic.com/research/building-effective-agents |
 | 5 | **LangChain Academy** | متوسط تا پیشرفته | LangGraph، State، Memory، Human-in-the-loop، Deep Agents، LangSmith | https://academy.langchain.com/ |
 
 ### منابع تخصصی برای سطح Senior
@@ -547,12 +547,12 @@ flowchart TB
 |---|---|---|
 | LLM Fundamentals | Andrej Karpathy — Deep Dive into LLMs like ChatGPT | https://www.youtube.com/watch?v=7xTGNNLPyMI |
 | LLM Fundamentals | Hugging Face LLM Course | https://huggingface.co/learn/llm-course |
-| Prompt Engineering | Anthropic Prompt Engineering Guide | https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview |
-| Prompt Engineering | OpenAI Prompt Engineering Guide | https://platform.openai.com/docs/guides/prompt-engineering |
-| Context Engineering | Anthropic — Effective Context Engineering for AI Agents | https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents |
-| Tool Design | Anthropic — Writing Effective Tools for Agents | https://www.anthropic.com/engineering/writing-tools-for-agents |
-| Agent Harness | Anthropic — Effective Harnesses for Long-running Agents | https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents |
-| Agent Harness | Claude Agent SDK | https://docs.claude.com/en/docs/agent-sdk/overview |
+| Prompt Engineering | Anthropic Prompt Engineering Guide | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview |
+| Prompt Engineering | OpenAI Prompt Engineering Guide | https://developers.openai.com/api/docs/guides/prompt-engineering |
+| Context Engineering | Anthropic — Effective Context Engineering for AI Agents | https://www.anthropic.com/research/effective-context-engineering-for-ai-agents |
+| Tool Design | Anthropic — Writing Effective Tools for Agents | https://www.anthropic.com/research/writing-tools-for-agents |
+| Agent Harness | Anthropic — Effective Harnesses for Long-running Agents | https://www.anthropic.com/research/effective-harnesses-for-long-running-agents |
+| Agent Harness | Claude Agent SDK | https://code.claude.com/docs/en/agent-sdk/overview |
 | Evaluation | Hamel Husain — Your AI Product Needs Evals | https://hamel.dev/blog/posts/evals/ |
 | Evaluation / Observability | Arize Phoenix | https://arize.com/docs/phoenix |
 | MCP | Model Context Protocol Docs | https://modelcontextprotocol.io/ |

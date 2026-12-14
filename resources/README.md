@@ -6,7 +6,7 @@
 | AI Agents | Agentic AI — Andrew Ng | دوره | https://www.deeplearning.ai/courses/agentic-ai/ | برای بعد |
 | AI Agents | Hugging Face AI Agents Course | دوره | https://huggingface.co/learn/agents-course | برای بعد |
 | AI Agents | OpenAI Agents SDK | مستندات | https://openai.github.io/openai-agents-python/ | برای بعد |
-| AI Agents | Building Effective Agents — Anthropic | مقاله | https://www.anthropic.com/engineering/building-effective-agents | برای بعد |
+| AI Agents | Building Effective Agents — Anthropic | مقاله | https://www.anthropic.com/research/building-effective-agents | برای بعد |
 | AI Agents | LangChain Academy | دوره | https://academy.langchain.com/ | برای بعد |
 
 وضعیت‌ها: `برای بعد` · `در حال خواندن` · `تمام شد`
