@@ -1,0 +1,24 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile all Python files
+        run: python -m compileall -q exercises projects
+      - name: Run exercise tests
+        run: |
+          for d in $(find exercises -name 'test_*.py' -exec dirname {} \; | sort -u); do
+            echo "== $d"
+            python -m unittest discover -s "$d" -p "test_*.py"
+          done
+      - name: Check shell scripts
+        run: shellcheck scripts/*.sh
