@@ -563,6 +563,23 @@ flowchart TB
 | AI UX | Google People + AI Guidebook | https://pair.withgoogle.com/guidebook/ |
 | AI Product | AI Product Management — Duke University (Coursera) | https://www.coursera.org/specializations/ai-product-management-duke |
 
+### منابع تکمیلی
+
+این‌ها در 2026-12-14 اضافه و بررسی شدند و همه باز می‌شوند. هنوز هیچ‌کدام را کامل نخوانده یا اجرا نکرده‌ام.
+
+| مهارت | منبع | لینک |
+|---|---|---|
+| Context Engineering | Anthropic Engineering — فهرست همه مقاله‌ها | https://www.anthropic.com/engineering |
+| Agent Harness | Awesome Harness — فهرست منابع (کوچک: ۱۱ ستاره، آخرین به‌روزرسانی آوریل ۲۰۲۶) | https://github.com/Turi-Labs/awesome-harness |
+| Agentic Engineering | Awesome Agentic Engineering Resources — فهرست منابع (EthicalML) | https://github.com/EthicalML/awesome-agentic-engineering-resources |
+| Evaluation / Observability | Phoenix — کد متن‌باز (GitHub) | https://github.com/Arize-ai/phoenix |
+| Evaluation / Observability | Arize AI — How To Debug AI Agents: Tracing, Observability & Evals (ویدیو) | https://www.youtube.com/watch?v=nWNWrtCDqaY |
+| Agent در Production | Google Cloud Tech — How Google engineers build AI agents in production (ویدیو) | https://www.youtube.com/watch?v=BKVDdL1InsA |
+| API و Backend | FastAPI Tutorial — آموزش قدم‌به‌قدم | https://fastapi.tiangolo.com/tutorial/ |
+| امنیت | OWASP Gen AI Security Project — صفحه اصلی | https://genai.owasp.org/ |
+| معماری و اقتصاد | Chip Huyen — وبلاگ و مقاله‌ها | https://huyenchip.com/ |
+| دوره‌های کوتاه | DeepLearning.AI — همه دوره‌ها | https://www.deeplearning.ai/courses |
+
 ### یک فریم‌ورک انتخاب کنید
 
 OpenAI Agents SDK، Claude Agent SDK و LangGraph هم‌پوشانی زیادی دارند. برای شروع **یکی** را عمیق یاد بگیرید (یا اصلاً بدون فریم‌ورک، مثل دوره Andrew Ng) و بقیه را فقط برای مقایسه بخوانید.

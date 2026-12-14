@@ -8,6 +8,9 @@
 | AI Agents | OpenAI Agents SDK | مستندات | https://openai.github.io/openai-agents-python/ | برای بعد |
 | AI Agents | Building Effective Agents — Anthropic | مقاله | https://www.anthropic.com/research/building-effective-agents | برای بعد |
 | AI Agents | LangChain Academy | دوره | https://academy.langchain.com/ | برای بعد |
+| AI Agents | Awesome Agentic Engineering Resources | فهرست منابع | https://github.com/EthicalML/awesome-agentic-engineering-resources | برای بعد |
+| AI Agents | How Google engineers build AI agents in production — Google Cloud Tech | ویدیو | https://www.youtube.com/watch?v=BKVDdL1InsA | برای بعد |
+| AI Evals | How To Debug AI Agents: Tracing, Observability & Evals — Arize AI | ویدیو | https://www.youtube.com/watch?v=nWNWrtCDqaY | برای بعد |
 
 وضعیت‌ها: `برای بعد` · `در حال خواندن` · `تمام شد`
 
